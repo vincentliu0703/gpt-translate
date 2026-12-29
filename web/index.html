@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雅思听写</title><link rel="stylesheet" href="style.css"></head><body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="mark" viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5z"/><path d="M10 8h4"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5zM15 8q4 4 0 8M18 5q7 7 0 14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2c6 0 7-12 13-12h3m-3-3 3 3-3 3"/></symbol>
+</defs></svg>
+<header><div class="brand"><span class="brandMark" aria-hidden="true">Aa</span><b>雅思听写</b></div><nav><button id="chapters"><svg><use href="#book"/></svg>章节练习</button><button id="mistakes"><svg><use href="#mark"/></svg>错题本 <span id="badCount"></span></button></nav><div class="today">今日完成 <strong id="today">0</strong> 题</div></header>
+<div id="home"><aside><div class="sideTitle">全部章节 <span id="chapterCount"></span></div><div id="side"></div></aside>
+<main id="content"></main></div><div id="practice" hidden></div><div id="notice" role="status" hidden></div>
+<script src="bank.js"></script><script src="app.js"></script></body></html>
